@@ -1,0 +1,106 @@
+{
+  "repo": "Lenovo-Xiaoxin-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo Xiaoxin Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Xiaoxin Intel (12 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo",
+    "xiaoxin"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/310-14ISK",
+      "slug": "lenovo-310-14isk-efi",
+      "title_en": "Lenovo Xiaoxin 310-14ISK",
+      "folder": "Lenovo-Xiaoxin-310-14ISK",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/700-15ISK",
+      "slug": "lenovo-700-15isk-efi",
+      "title_en": "Lenovo Xiaoxin 700-15ISK",
+      "folder": "Lenovo-Xiaoxin-700-15ISK",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/Air 12",
+      "slug": "lenovo-air-12-efi",
+      "title_en": "Lenovo Xiaoxin Air 12",
+      "folder": "Lenovo-Xiaoxin-Air-12",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/Air 14IIL 2020",
+      "slug": "lenovo-air-14iil-2020-efi",
+      "title_en": "Lenovo Xiaoxin Air 14IIL 2020",
+      "folder": "Lenovo-Xiaoxin-Air-14IIL-2020",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/Air 14IWL 2019",
+      "slug": "lenovo-air-14iwl-2019-efi",
+      "title_en": "Lenovo Xiaoxin Air 14IWL 2019",
+      "folder": "Lenovo-Xiaoxin-Air-14IWL-2019",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/Air 15 2019",
+      "slug": "lenovo-air-15-2019-efi",
+      "title_en": "Lenovo Xiaoxin Air 15 2019",
+      "folder": "Lenovo-Xiaoxin-Air-15-2019",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/Air 15IIL 2020",
+      "slug": "lenovo-air-15iil-2020-efi",
+      "title_en": "Lenovo Xiaoxin Air 15IIL 2020",
+      "folder": "Lenovo-Xiaoxin-Air-15IIL-2020",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/Air 15IKBR 2018",
+      "slug": "lenovo-air-15ikbr-2018-efi",
+      "title_en": "Lenovo Xiaoxin Air 15IKBR 2018",
+      "folder": "Lenovo-Xiaoxin-Air-15IKBR-2018",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/潮7000-13_14_15",
+      "slug": "lenovo-7000-13-14-15-efi",
+      "title_en": "Lenovo Xiaoxin Chao 7000-13 14 15",
+      "folder": "Lenovo-Xiaoxin-Chao-7000-13-14-15",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/Pro 13IML 2019 2020",
+      "slug": "lenovo-pro-13iml-2019-2020-efi",
+      "title_en": "Lenovo Xiaoxin Pro 13IML 2019 2020",
+      "folder": "Lenovo-Xiaoxin-Pro-13IML-2019-2020",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/RUI7000",
+      "slug": "lenovo-rui7000-efi",
+      "title_en": "Lenovo Xiaoxin RUI7000",
+      "folder": "Lenovo-Xiaoxin-RUI7000",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/小新/V1000 V2000",
+      "slug": "lenovo-v1000-v2000-efi",
+      "title_en": "Lenovo Xiaoxin V1000 V2000",
+      "folder": "Lenovo-Xiaoxin-V1000-V2000",
+      "version": "1.0.8"
+    }
+  ]
+}
