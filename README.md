@@ -17,18 +17,18 @@
 
 ## Supported Models
 
-- **Lenovo Xiaoxin 310-14ISK** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-310-14ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-310-14isk-efi/)
-- **Lenovo Xiaoxin 700-15ISK** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-700-15ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-700-15isk-efi/)
-- **Lenovo Xiaoxin Air 12** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-12-EFI.7z) · [Details](https://ocboot.com/lenovo-air-12-efi/)
-- **Lenovo Xiaoxin Air 14IIL 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-14IIL-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-air-14iil-2020-efi/)
-- **Lenovo Xiaoxin Air 14IWL 2019** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-14IWL-2019-EFI.7z) · [Details](https://ocboot.com/lenovo-air-14iwl-2019-efi/)
-- **Lenovo Xiaoxin Air 15 2019** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-15-2019-EFI.7z) · [Details](https://ocboot.com/lenovo-air-15-2019-efi/)
-- **Lenovo Xiaoxin Air 15IIL 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-15IIL-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-air-15iil-2020-efi/)
-- **Lenovo Xiaoxin Air 15IKBR 2018** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-15IKBR-2018-EFI.7z) · [Details](https://ocboot.com/lenovo-air-15ikbr-2018-efi/)
-- **Lenovo Xiaoxin Chao 7000-13 14 15** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Chao-7000-13-14-15-EFI.7z) · [Details](https://ocboot.com/lenovo-7000-13-14-15-efi/)
-- **Lenovo Xiaoxin Pro 13IML 2019 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Pro-13IML-2019-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-pro-13iml-2019-2020-efi/)
-- **Lenovo Xiaoxin RUI7000** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-RUI7000-EFI.7z) · [Details](https://ocboot.com/lenovo-rui7000-efi/)
-- **Lenovo Xiaoxin V1000 V2000** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-V1000-V2000-EFI.7z) · [Details](https://ocboot.com/lenovo-v1000-v2000-efi/)
+- **Lenovo Xiaoxin 310-14ISK** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-310-14ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-310-14isk-hackintosh-efi/)
+- **Lenovo Xiaoxin 700-15ISK** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-700-15ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-700-15isk-hackintosh-efi/)
+- **Lenovo Xiaoxin Air 12** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-12-EFI.7z) · [Details](https://ocboot.com/lenovo-air-12-hackintosh-efi/)
+- **Lenovo Xiaoxin Air 14IIL 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-14IIL-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-air-14iil-2020-hackintosh-efi/)
+- **Lenovo Xiaoxin Air 14IWL 2019** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-14IWL-2019-EFI.7z) · [Details](https://ocboot.com/lenovo-air-14iwl-2019-hackintosh-efi/)
+- **Lenovo Xiaoxin Air 15 2019** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-15-2019-EFI.7z) · [Details](https://ocboot.com/lenovo-air-15-2019-hackintosh-efi/)
+- **Lenovo Xiaoxin Air 15IIL 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-15IIL-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-air-15iil-2020-hackintosh-efi/)
+- **Lenovo Xiaoxin Air 15IKBR 2018** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-15IKBR-2018-EFI.7z) · [Details](https://ocboot.com/lenovo-air-15ikbr-2018-hackintosh-efi/)
+- **Lenovo Xiaoxin Chao 7000-13 14 15** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Chao-7000-13-14-15-EFI.7z) · [Details](https://ocboot.com/lenovo-7000-13-14-15-hackintosh-efi/)
+- **Lenovo Xiaoxin Pro 13IML 2019 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Pro-13IML-2019-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-pro-13iml-2019-2020-hackintosh-efi/)
+- **Lenovo Xiaoxin RUI7000** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-RUI7000-EFI.7z) · [Details](https://ocboot.com/lenovo-rui7000-hackintosh-efi/)
+- **Lenovo Xiaoxin V1000 V2000** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-V1000-V2000-EFI.7z) · [Details](https://ocboot.com/lenovo-v1000-v2000-hackintosh-efi/)
 
 ## Installation Guide
 
